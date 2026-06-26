@@ -1,3 +1,21 @@
+# Mudanzas Express - App de Servicios API
+
+> **Semana 05 — Networking y TanStack Query v5** | Dominio: Mudanzas | Entidad: Servicios
+
+## Qué es
+
+Aplicación móvil que consume una API REST con Axios y TanStack Query v5 para gestionar servicios de mudanza. Lista servicios desde la API, permite ver el detalle completo y crear nuevos servicios mediante un formulario. Incluye manejo de estados loading, error, empty y pull-to-refresh.
+
+## Para qué sirve
+
+Para que el equipo operativo pueda consultar el catálogo de servicios disponibles desde una fuente de datos remota, ver detalles específicos (tipo, precio, duración) y crear nuevos servicios de forma dinámica sin necesidad de recargar la app.
+
+## Impacto
+
+Digitaliza la gestión del catálogo de servicios al centralizar los datos en una API, elimina la necesidad de datos mock estáticos, mejora la experiencia con estados de carga/error controlados y permite la actualización en tiempo real mediante invalidación de caché.
+
+---
+
 # Proyecto Semana 05 — Networking y TanStack Query v5
 
 ## 🎯 Objetivo
@@ -8,7 +26,7 @@ Construir una app que consume una **API REST real** usando Axios y TanStack Quer
 
 ## 📋 Tu Dominio Asignado
 
-**Dominio**: _El instructor te asignará tu dominio_
+**Dominio**: Mudanzas — Servicios
 
 Todos los aprendices implementan la misma arquitectura (Axios + TanStack Query) aplicada a su contexto único.
 
@@ -85,16 +103,6 @@ starter/
 
 Ver [rubrica-evaluacion.md](../../rubrica-evaluacion.md)
 
-
-Implementar los conceptos de **Networking y TanStack Query v5** aplicados a tu dominio asignado.
-
-## 📋 Tu Dominio Asignado
-
-**Dominio**: [El instructor te asignará tu dominio único al inicio del bootcamp]
-
-> 📌 Recuerda: tu implementación debe ser coherente con tu dominio.
-> No copies implementaciones de otros aprendices.
-
 ## 🚀 Cómo ejecutar
 
 ```bash
@@ -102,13 +110,3 @@ cd starter
 pnpm install
 pnpm start
 ```
-
-## 🛠️ Entregables
-
-1. App funcional en simulador iOS y/o Android
-2. Código adaptado a tu dominio
-3. README actualizado con descripción de tu implementación
-
-## 📊 Criterios de Evaluación
-
-Ver [../../rubrica-evaluacion.md](../../rubrica-evaluacion.md)
